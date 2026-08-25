@@ -1,0 +1,11 @@
+Model Information:
+* title:	Hangar Apron
+* source:	https://sketchfab.com/3d-models/hangar-apron-b7c0ed2acbe84c2bb34d2196d62c4370
+* author:	emreak5050 (https://sketchfab.com/emreak5050)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Hangar Apron" (https://sketchfab.com/3d-models/hangar-apron-b7c0ed2acbe84c2bb34d2196d62c4370) by emreak5050 (https://sketchfab.com/emreak5050) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

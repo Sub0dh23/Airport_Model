@@ -1,0 +1,11 @@
+Model Information:
+* title:	Fan-barrier
+* source:	https://sketchfab.com/3d-models/fan-barrier-9b76e3c3be714fbbaac56626ac74bd22
+* author:	karapuzzz (https://sketchfab.com/karapuzzz)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Fan-barrier" (https://sketchfab.com/3d-models/fan-barrier-9b76e3c3be714fbbaac56626ac74bd22) by karapuzzz (https://sketchfab.com/karapuzzz) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
